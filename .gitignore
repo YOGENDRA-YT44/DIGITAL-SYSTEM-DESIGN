@@ -1,0 +1,16 @@
+@"
+# Ignore Vivado project folders and generated files
+*.cache/
+*.sim/
+*.runs/
+*.hw/
+*.ip_user_files/
+*.srcs/
+*.xpr
+*.wdb
+*.log
+*.pb
+*.jou
+*.xdbg
+*.ini
+"@ | Out-File -FilePath ".gitignore" -Encoding ascii
