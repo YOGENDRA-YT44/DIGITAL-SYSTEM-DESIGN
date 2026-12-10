@@ -31,7 +31,6 @@ module nandgate_tb;
   );
   initial
   begin
-    $monitor ("Time=%t,a=%b,b=%b,c=%b",$time,a_tb,b_tb,c_tb);
   a_tb=0;
   b_tb=0;
   #10;
